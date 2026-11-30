@@ -94,8 +94,6 @@
   <img src="https://www.gitskins.com/api/section/social?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="haiyun.cai contact links" />
 </picture>
 <p><a href="https://github.com/laurencechua">GitHub</a></p>
-<p><sub>haiyun.cai · Wow Profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=laurencechua">GitSkins</a></sub></p>
-</div>
 
 <div data-importer="music" align="center">
   <a href="https://open.spotify.com/user/riiofxa0cm8mi1icyziiapbw1">
