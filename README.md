@@ -95,10 +95,8 @@
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<div data-importer="music" align="center">
-  <a href="https://open.spotify.com/user/riiofxa0cm8mi1icyziiapbw1">
-    <img src="[![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=riiofxa0cm8mi1icyziiapbw1&count=7&width=750&footer=wave)](https://open.spotify.com/user/riiofxa0cm8mi1icyziiapbw1)" alt="Spotify recently played"  />
-  </a>
-</div>
+<a href="https://open.spotify.com/user/riiofxa0cm8mi1icyziiapbw1">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=riiofxa0cm8mi1icyziiapbw1&amp;count=6&amp;width=750&amp;footer=wave" alt="Spotify recently played" width="750" />
+</a>
 
 ###
