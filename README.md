@@ -6,7 +6,6 @@
 </picture></a>
 <p><strong>Frontend or full-stack engineer</strong> · the public internet</p>
 <p>&quot;A thousand fingers point at me. I stare back cold.&quot; - Lu Xun</p>
-<p><a href="https://github.com/laurencechua">GitHub</a></p>
 </div>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
@@ -93,7 +92,8 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-social-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/social?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="haiyun.cai contact links" />
 </picture>
-<p><a href="https://github.com/laurencechua">GitHub</a></p>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 <div data-importer="music" align="center">
   <a href="https://open.spotify.com/user/riiofxa0cm8mi1icyziiapbw1">
