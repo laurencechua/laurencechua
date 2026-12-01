@@ -82,10 +82,7 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 </div>
 
-<!-- To add your formal photo: upload a picture named profile-photo.jpg to this repo,
-then put this line above the "About me" heading (remove the arrows):
-<img src="profile-photo.jpg" width="180" alt="Jhon Laurence L. Chua" /> -->
-
+<img src="Chua, Jhon Laurence L..jpeg" width="180" alt="Jhon Laurence L. Chua" />
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
