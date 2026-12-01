@@ -41,7 +41,8 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 | Area | Details |
 | --- | --- |
-| Programming | HTML, CSS, JavaScript, PHP, Java |
+| Programming | Java, Python, C |
+| Web Development | HTML, CSS, JavaScript, PHP |
 | Databases | IBM DB2 Cloud, SQL |
 | Tools | VS Code, Eclipse, Git and GitHub, Lucidchart, Jaspersoft Studio, Microsoft Excel |
 | Marketing | Ad copywriting, campaign concepts, social media content, Canva and Google Workspace |
