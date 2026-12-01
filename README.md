@@ -82,7 +82,7 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 </div>
 
-<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" alt="Jhon Laurence L. Chua"/></sub></p>
+<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" width="500" height="500 "alt="Jhon Laurence L. Chua"/></sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
