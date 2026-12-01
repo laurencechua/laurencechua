@@ -87,10 +87,5 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<div align="center">
-<a href="https://open.spotify.com/user/riiofxa0cm8mi1icyziiapbw1">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=riiofxa0cm8mi1icyziiapbw1&amp;count=6&amp;width=750&amp;footer=wave" alt="Spotify recently played" width="750" />
-</a>
-  </div>
 
 ###
