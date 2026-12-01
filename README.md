@@ -1,97 +1,89 @@
 <div align="center">
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=laurencechua"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=living-identity&label=haiyun.cai&v=wow-living-identity-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=living-identity&label=haiyun.cai&v=wow-living-identity-1&mode=dark" width="100%" alt="haiyun.cai animated Living Identity portrait and ASCII name" />
+<a href="https://laurencechua.github.io/laurencechuawebresume/"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=living-identity&label=Jhon%20Laurence%20L.%20Chua&v=wow-living-identity-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/hero?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=living-identity&label=Jhon%20Laurence%20L.%20Chua&v=wow-living-identity-1&mode=dark" width="100%" alt="Jhon Laurence L. Chua animated portrait and ASCII name" />
 </picture></a>
-<p><strong>Frontend or full-stack engineer</strong> · the public internet</p>
-<p>&quot;A thousand fingers point at me. I stare back cold.&quot; - Lu Xun</p>
+
+**Jhon Laurence L. Chua**
+
+<sub>BS Information Technology student · New Era University</sub>
+
+<sub>HTML · CSS · JavaScript · PHP · IBM DB2</sub>
+
+<p>✦ ───────────────────────────── ✦</p>
+
 </div>
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+## About me
 
-<h2>Identity, with signal</h2>
+I am **Jhon Laurence L. Chua**, a BS Information Technology student at New Era University with a flair for coding and database management. I like breaking down hard problems and building clean, working solutions, and I keep learning by shipping small projects instead of only reading about them.
 
-<table width="100%" style="display:table;width:100%;table-layout:fixed;">
-<tr>
-<td width="62%" valign="top"><p>&quot;A thousand fingers point at me. I stare back cold.&quot; - Lu Xun</p><p><strong>Focus:</strong> `CSS` · `HTML`</p><p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p></td>
-<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>2</strong> repos<br /><strong>0</strong> stars<br /><strong>20</strong> contributions<br /><strong>0</strong> followers</p></td>
-</tr>
-</table>
+I am also comfortable with marketing work: ad copy, campaign concepts, social media content, and simple layouts, so I can help on both the technical and the creative side of a project.
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+## Education
 
-<h2>What moves the work</h2>
+| Level | School | Year |
+| --- | --- | --- |
+| College | New Era University, Main Branch — BS Information Technology | 2025 – Present |
+| Senior High School | New Era Integrated School | 2023 – 2025 |
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&items=CSS%3A%3ACurrent%20focus%7CHTML%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/highlights?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&items=CSS%3A%3ACurrent%20focus%7CHTML%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="haiyun.cai animated profile highlights" />
-</picture>
+## Certifications
 
-<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-ai-foundations-associate/pexam_1Z0-1122-23)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-data-management-2023-foundations-associate/pexam_1Z0-1105-23)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-foundations-associate/pexam_1Z0-1085-23)
+- [SQL and Relational Databases 101](https://cognitiveclass.ai/courses/learn-sql-relational-databases) — IBM Cognitive Class
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+## Skill sets
 
-<h2>The tools behind the signal</h2>
+| Area | Details |
+| --- | --- |
+| Programming | HTML, CSS, JavaScript, PHP, Java |
+| Databases | IBM DB2 Cloud, SQL |
+| Tools | VS Code, Eclipse, Git and GitHub, Lucidchart, Jaspersoft Studio, Microsoft Excel |
+| Marketing | Ad copywriting, campaign concepts, social media content, Canva and Google Workspace |
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="haiyun.cai animated technology stack" />
-</picture>
+## Projects
 
-<p align="center"><sub>CSS · HTML · chosen for the work, not the trend</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Built, shipped, shared</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&repos=laurencechua%2Flaurencechuawebresume%2Claurencechua%2Fmyjourneytocybersecurity&variant=wow&v=wow-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&repos=laurencechua%2Flaurencechuawebresume%2Claurencechua%2Fmyjourneytocybersecurity&variant=wow&v=wow-projects-1&mode=dark" width="100%" alt="haiyun.cai animated project constellation" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&repos=laurencechua%2Flaurencechuawebresume%2Claurencechua%2Fmyjourneytocybersecurity&variant=wow-timeline&v=wow-timeline-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&repos=laurencechua%2Flaurencechuawebresume%2Claurencechua%2Fmyjourneytocybersecurity&variant=wow-timeline&v=wow-timeline-1&mode=dark" width="100%" alt="haiyun.cai animated project launch timeline" />
-</picture>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top"><p><strong><a href="https://github.com/laurencechua/laurencechuawebresume">laurencechuawebresume</a></strong></p><p>A selected project from this public body of work.</p><p><sub>CSS · ⭐ 0</sub></p></td>
-<td width="50%" valign="top"><p><strong><a href="https://github.com/laurencechua/myjourneytocybersecurity">myjourneytocybersecurity</a></strong></p><p>A selected project from this public body of work.</p><p><sub>CSS · ⭐ 0</sub></p></td>
-</tr>
-</table>
+| Project | What it is |
+| --- | --- |
+| [laurencechuawebresume](https://github.com/laurencechua/laurencechuawebresume) | My online resume, built with HTML and CSS — [view it live](https://laurencechua.github.io/laurencechuawebresume/) |
+| [myjourneytocybersecurity](https://github.com/laurencechua/myjourneytocybersecurity) | A running log of what I learn on the way into cybersecurity |
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<h2>Momentum, made visible</h2>
+## GitHub, at a glance
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="haiyun.cai animated GitHub signal" />
+  <img src="https://www.gitskins.com/api/section/stats?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Jhon Laurence L. Chua GitHub stats" />
 </picture>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>The trail behind the work</h2>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="haiyun.cai contribution energy field" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Jhon Laurence L. Chua contribution heatmap" />
 </picture>
-
-<p align="center"><sub>1 day current streak · 10 active days</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
+## Reach me
+
 <div align="center">
-<p><sub>KEEP THE SIGNAL MOVING</sub></p>
-<h2>Make something worth noticing</h2>
-<p>I like working with people who care about craft, context, and shipping the useful version.</p>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-social-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/social?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="haiyun.cai contact links" />
-</picture>
+
+| Where | Link |
+| --- | --- |
+| LinkedIn | [linkedin.com/in/chua-jhon-laurence-97a8a1439](https://www.linkedin.com/in/chua-jhon-laurence-97a8a1439) |
+| Email | [claurence131@gmail.com](mailto:claurence131@gmail.com) |
+| Web resume | [laurencechua.github.io/laurencechuawebresume](https://laurencechua.github.io/laurencechuawebresume/) |
+| GitHub | [github.com/laurencechua](https://github.com/laurencechua) |
+
+</div>
+
+<!-- To add your formal photo: upload a picture named profile-photo.jpg to this repo,
+then put this line above the "About me" heading (remove the arrows):
+<img src="profile-photo.jpg" width="180" alt="Jhon Laurence L. Chua" /> -->
+
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
