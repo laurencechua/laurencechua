@@ -33,7 +33,7 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 ## Certifications
 
 - [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-ai-foundations-associate/pexam_1Z0-1122-23)
-- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-data-management-2023-foundations-associate/pexam_1Z0-1105-23)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=502922C47B4A63546D014A8C0ACA70599DCC4CC741DE624212FC2E494E67CA40)
 - [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=63D741A4FA8A3EDF5C219E168AF4023CCD6C3AF1FA0EDF4C6971593CE31FD318)
 - [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/949d96a2375b428f88e535bfb9666af5) — IBM Cognitive Class
 
