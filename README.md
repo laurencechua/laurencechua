@@ -13,6 +13,8 @@
 
 <p>✦ ───────────────────────────── ✦</p>
 
+<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" width="400" height="400 "alt="Jhon Laurence L. Chua"/></sub></p>
+
 </div>
 
 ## About me
