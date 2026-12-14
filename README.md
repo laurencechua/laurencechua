@@ -83,8 +83,6 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 </div>
 
-<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" width="500" height="500 "alt="Jhon Laurence L. Chua"/></sub></p>
-
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 [![FlagPulse Profile](https://img.shields.io/badge/FlagPulse-haiyunn_%7C_Bronze_%7C_0_XP-06b6d4?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=091124)](https://www.flagpulse.xyz/?u=haiyunn)
