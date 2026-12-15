@@ -1,19 +1,12 @@
+<!-- laurencechua/laurencechua — profile README. The hero, projects, stats and heatmap are SVG cards in ./assets; everything else is plain markdown. -->
+
 <div align="center">
 
-<a href="https://laurencechua.github.io/laurencechuawebresume/"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=living-identity&label=Jhon%20Laurence%20L.%20Chua&v=wow-living-identity-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=living-identity&label=Jhon%20Laurence%20L.%20Chua&v=wow-living-identity-1&mode=dark" width="100%" alt="Jhon Laurence L. Chua animated portrait and ASCII name" />
-</picture></a>
+<a href="https://laurencechua.github.io/laurencechuawebresume/">
+  <img src="./assets/header.svg" width="100%" alt="Jhon Laurence L. Chua — terminal hero card with animated portrait" />
+</a>
 
-**Jhon Laurence L. Chua**
-
-<sub>BS Information Technology student · New Era University</sub>
-
-<sub>HTML · CSS · JavaScript · PHP · IBM DB2</sub>
-
-<p>✦ ───────────────────────────── ✦</p>
-
-<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" width="400" height="400 "alt="Jhon Laurence L. Chua"/></sub></p>
+<p align="center"><img src="./assets/portrait.jpg" width="400" alt="Portrait of Jhon Laurence L. Chua" /></p>
 
 </div>
 
@@ -49,32 +42,19 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 | Tools | VS Code, Eclipse, Git and GitHub, Lucidchart, Jaspersoft Studio, Microsoft Excel |
 | Marketing | Ad copywriting, campaign concepts, social media content, Canva and Google Workspace |
 
-## Projects
+<img src="./assets/projects.svg" width="100%" alt="Projects: laurencechuawebresume and myjourneytocybersecurity" />
 
-| Project | What it is |
-| --- | --- |
-| [laurencechuawebresume](https://github.com/laurencechua/laurencechuawebresume) | My online resume, built with HTML and CSS — [view it live](https://laurencechua.github.io/laurencechuawebresume/) |
-| [myjourneytocybersecurity](https://github.com/laurencechua/myjourneytocybersecurity) | A running log of what I learn on the way into cybersecurity |
+<p align="center">
+  <a href="https://github.com/laurencechua/laurencechuawebresume"><img src="https://img.shields.io/badge/repo-laurencechuawebresume-1f2b4d?style=flat-square&amp;labelColor=0b0f1a&amp;logo=github&amp;logoColor=e8ecf8" alt="Repository: laurencechuawebresume" /></a>
+  <a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="https://img.shields.io/badge/live-resume-d92f45?style=flat-square&amp;labelColor=0b0f1a" alt="Live web resume" /></a>
+  <a href="https://github.com/laurencechua/myjourneytocybersecurity"><img src="https://img.shields.io/badge/repo-myjourneytocybersecurity-1f2b4d?style=flat-square&amp;labelColor=0b0f1a&amp;logo=github&amp;logoColor=e8ecf8" alt="Repository: myjourneytocybersecurity" /></a>
+</p>
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, stars, contributions and followers" />
 
-## GitHub, at a glance
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Jhon Laurence L. Chua GitHub stats" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=laurencechua&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F318529186%3Fu%3D45bb898ee20db0d1bf571ebf50dc39eb0f4931ef%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Jhon Laurence L. Chua contribution heatmap" />
-</picture>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+<img src="./assets/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last year" />
 
 ## Reach me
-
-<div align="center">
 
 | Where | Link |
 | --- | --- |
@@ -83,11 +63,6 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 | Web resume | [laurencechua.github.io/laurencechuawebresume](https://laurencechua.github.io/laurencechuawebresume/) |
 | GitHub | [github.com/laurencechua](https://github.com/laurencechua) |
 
-</div>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-[![FlagPulse Profile](https://img.shields.io/badge/FlagPulse-haiyunn_%7C_Bronze_%7C_0_XP-06b6d4?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=091124)](https://www.flagpulse.xyz/?u=haiyunn)
-
-
-###
+<p align="center">
+  <a href="https://www.flagpulse.xyz/?u=haiyunn"><img src="https://img.shields.io/badge/FlagPulse-haiyunn_%7C_Bronze_%7C_0_XP-06b6d4?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=white&amp;labelColor=091124" alt="FlagPulse profile: haiyunn, Bronze, 0 XP" /></a>
+</p>

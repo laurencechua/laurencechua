@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" width="900" height="324" role="img" aria-label="Projects: laurencechuawebresume and myjourneytocybersecurity">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="1" stop-color="#150d1a"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a30"/>
+      <stop offset="1" stop-color="#0d1322"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="0.62">
+      <stop offset="0" stop-color="#ff3b4e" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ff3b4e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect x="1" y="1" width="898" height="322" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="324" fill="url(#bg)"/>
+    <rect width="900" height="324" fill="url(#glow)"/>
+    <rect x="0" y="0" width="900" height="3" fill="#ff3b4e" opacity="0.75"/>
+  </g>
+  <rect x="1" y="1" width="898" height="322" rx="16" fill="none" stroke="#1d2744" stroke-width="2"/>
+
+  <!-- window chrome -->
+  <circle cx="30" cy="26" r="6" fill="#ff5f57"/>
+  <circle cx="52" cy="26" r="6" fill="#febc2e"/>
+  <circle cx="74" cy="26" r="6" fill="#28c840"/>
+  <text x="100" y="31" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#5b6785" letter-spacing="2">laurencechua@github: ~/projects</text>
+  <line x1="1" y1="48" x2="899" y2="48" stroke="#1d2744"/>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <text x="50" y="86" font-size="11" letter-spacing="4" fill="#ff3b4e">PROJECTS</text>
+    <text x="50" y="118" font-size="24" font-weight="700" fill="#e8ecf8">Built to be used</text>
+    <line x1="50" y1="136" x2="850" y2="136" stroke="#8fa0c8" stroke-opacity="0.35" stroke-dasharray="4 8"/>
+
+    <!-- project 1 -->
+    <g>
+      <rect x="50" y="156" width="390" height="144" rx="12" fill="url(#panel)" stroke="#1d2744"/>
+      <rect x="66" y="156" width="44" height="2" fill="#ff3b4e"/>
+      <text x="68" y="186" font-size="15" font-weight="700" fill="#e8ecf8">laurencechuawebresume</text>
+      <text x="422" y="186" font-size="11" fill="#5b6785" text-anchor="end">01</text>
+      <g font-size="11.5" fill="#8fa0c8">
+        <text x="68" y="212">My online resume in plain HTML and CSS,</text>
+        <text x="68" y="229">deployed free on GitHub Pages.</text>
+      </g>
+      <text x="68" y="252" font-size="10" fill="#5b6785">HTML &#183; CSS &#183; GitHub Pages</text>
+      <text x="68" y="276" font-size="10" fill="#ff3b4e">laurencechua.github.io/laurencechuawebresume</text>
+      <text x="422" y="276" font-size="11" fill="#ff3b4e" text-anchor="end">&#8599;</text>
+    </g>
+
+    <!-- project 2 -->
+    <g>
+      <rect x="460" y="156" width="390" height="144" rx="12" fill="url(#panel)" stroke="#1d2744"/>
+      <rect x="476" y="156" width="44" height="2" fill="#6ea8ff"/>
+      <text x="478" y="186" font-size="15" font-weight="700" fill="#e8ecf8">myjourneytocybersecurity</text>
+      <text x="832" y="186" font-size="11" fill="#5b6785" text-anchor="end">02</text>
+      <g font-size="11.5" fill="#8fa0c8">
+        <text x="478" y="212">A running log of what I learn on the</text>
+        <text x="478" y="229">way into cybersecurity.</text>
+      </g>
+      <text x="478" y="252" font-size="10" fill="#5b6785">Notes &#183; Security &#183; Practice</text>
+      <text x="478" y="276" font-size="10" fill="#6ea8ff">github.com/laurencechua/myjourneytocybersecurity</text>
+      <text x="832" y="276" font-size="11" fill="#6ea8ff" text-anchor="end">&#8599;</text>
+    </g>
+  </g>
+</svg>
