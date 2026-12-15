@@ -42,12 +42,15 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 | Tools | VS Code, Eclipse, Git and GitHub, Lucidchart, Jaspersoft Studio, Microsoft Excel |
 | Marketing | Ad copywriting, campaign concepts, social media content, Canva and Google Workspace |
 
-<img src="./assets/projects.svg" width="100%" alt="Projects: laurencechuawebresume and myjourneytocybersecurity" />
+## Projects
+
+<a href="https://github.com/laurencechua/laurencechuawebresume"><img src="./assets/project-resume.svg" width="100%" alt="Project 01: laurencechuawebresume — my online resume in plain HTML and CSS, deployed on GitHub Pages" /></a>
+
+<a href="https://github.com/laurencechua/myjourneytocybersecurity"><img src="./assets/project-security.svg" width="100%" alt="Project 02: myjourneytocybersecurity — a running log of what I learn on the way into cybersecurity" /></a>
 
 <p align="center">
-  <a href="https://github.com/laurencechua/laurencechuawebresume"><img src="https://img.shields.io/badge/repo-laurencechuawebresume-1f2b4d?style=flat-square&amp;labelColor=0b0f1a&amp;logo=github&amp;logoColor=e8ecf8" alt="Repository: laurencechuawebresume" /></a>
-  <a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="https://img.shields.io/badge/live-resume-d92f45?style=flat-square&amp;labelColor=0b0f1a" alt="Live web resume" /></a>
-  <a href="https://github.com/laurencechua/myjourneytocybersecurity"><img src="https://img.shields.io/badge/repo-myjourneytocybersecurity-1f2b4d?style=flat-square&amp;labelColor=0b0f1a&amp;logo=github&amp;logoColor=e8ecf8" alt="Repository: myjourneytocybersecurity" /></a>
+  <a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="https://img.shields.io/badge/open-live_resume-d92f45?style=flat-square&amp;labelColor=0b0f1a&amp;logo=githubpages&amp;logoColor=e8ecf8" alt="Open the live web resume" /></a>
+  <a href="https://github.com/laurencechua?tab=repositories"><img src="https://img.shields.io/badge/browse-all_repositories-1f2b4d?style=flat-square&amp;labelColor=0b0f1a&amp;logo=github&amp;logoColor=e8ecf8" alt="Browse all repositories" /></a>
 </p>
 
 <img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, stars, contributions and followers" />
