@@ -1,0 +1,47 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    # Daily at 03:23 UTC = 11:23 AM Manila time.
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild stats.svg and heatmap.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: laurencechua
+        run: python scripts/build_cards.py
+
+      - name: Commit when the numbers moved
+        run: |
+          if git diff --quiet -- assets/stats.svg assets/heatmap.svg; then
+            echo "Cards are already current."
+            exit 0
+          fi
+
+          git config user.name "Jhon Laurence L. Chua"
+          git config user.email "318529186+laurencechua@users.noreply.github.com"
+
+          git add assets/stats.svg assets/heatmap.svg
+          git commit -m "chore: refresh profile cards"
+          git push
