@@ -1,10 +1,16 @@
-<!-- laurencechua/laurencechua — profile README. The hero, projects, stats and heatmap are SVG cards in ./assets; everything else is plain markdown. -->
-
 <div align="center">
 
-<a href="https://laurencechua.github.io/laurencechuawebresume/">
-  <img src="./assets/header.svg" width="100%" alt="Jhon Laurence L. Chua — terminal hero card with animated portrait" />
-</a><br>
+<a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="./header.svg" width="100%" alt="Jhon Laurence L. Chua - BSIT student, aspiring cybersecurity engineer" /></a>
+
+**Jhon Laurence L. Chua**
+
+<sub>BS Information Technology student · New Era University</sub>
+
+<sub>HTML · CSS · JavaScript · PHP · IBM DB2</sub>
+
+<p>✦ ───────────────────────────── ✦</p>
+
+<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" width="400" height="400" alt="Jhon Laurence L. Chua"/></sub></p>
 
 </div>
 
@@ -30,6 +36,18 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 - [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=63D741A4FA8A3EDF5C219E168AF4023CCD6C3AF1FA0EDF4C6971593CE31FD318)
 - [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/949d96a2375b428f88e535bfb9666af5) — IBM Cognitive Class
 
+## CTF competitions
+
+| Event | Team | Result | Proof |
+| --- | --- | --- | --- |
+| TUCTF 2026 | cyb3rtux | 97th overall · 55th in the University bracket | [Certificate](./assets/certs/tuctf26-certificate.png) |
+| Human vs Machine 01 (OpenPandora) · Dec 5–6, 2026 | cyb3rtux | #107 of 213 teams · #27 in the Pure Human division · 29 challenges solved · 4650 pts | [Certificate](./assets/certs/human-vs-machine-01-certificate.png) · [Verify](https://tools.openpandora.tech/certificates.html) |
+
+<p align="center">
+  <a href="./assets/certs/tuctf26-certificate.png"><img src="./assets/certs/tuctf26-certificate.png" width="48%" alt="TUCTF26 certificate of completion"></a>
+  <a href="./assets/certs/human-vs-machine-01-certificate.png"><img src="./assets/certs/human-vs-machine-01-certificate.png" width="48%" alt="OpenPandora Human vs Machine 01 team finisher certificate"></a>
+</p>
+
 ## Skill sets
 
 | Area | Details |
@@ -42,20 +60,24 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 ## Projects
 
-<a href="https://github.com/laurencechua/laurencechuawebresume"><img src="./assets/project-resume.svg" width="100%" alt="Project 01: laurencechuawebresume — my online resume in plain HTML and CSS, deployed on GitHub Pages" /></a>
+| Project | What it is |
+| --- | --- |
+| [laurencechuawebresume](https://github.com/laurencechua/laurencechuawebresume) | My online resume, built with HTML and CSS — [view it live](https://laurencechua.github.io/laurencechuawebresume/) |
+| [myjourneytocybersecurity](https://github.com/laurencechua/myjourneytocybersecurity) | A running log of what I learn on the way into cybersecurity |
 
-<a href="https://github.com/laurencechua/myjourneytocybersecurity"><img src="./assets/project-security.svg" width="100%" alt="Project 02: myjourneytocybersecurity — a running log of what I learn on the way into cybersecurity" /></a>
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<p align="center">
-  <a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="https://img.shields.io/badge/open-live_resume-d92f45?style=flat-square&amp;labelColor=0b0f1a&amp;logo=githubpages&amp;logoColor=e8ecf8" alt="Open the live web resume" /></a>
-  <a href="https://github.com/laurencechua?tab=repositories"><img src="https://img.shields.io/badge/browse-all_repositories-1f2b4d?style=flat-square&amp;labelColor=0b0f1a&amp;logo=github&amp;logoColor=e8ecf8" alt="Browse all repositories" /></a>
-</p>
+## GitHub, at a glance
 
-<img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, stars, contributions and followers" />
+<img src="./stats.svg" width="100%" alt="GitHub stats: 4 repositories, 0 stars, 110 contributions, 2 followers" />
 
-<img src="./assets/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last year" />
+<img src="./heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
 ## Reach me
+
+<div align="center">
 
 | Where | Link |
 | --- | --- |
@@ -64,6 +86,6 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 | Web resume | [laurencechua.github.io/laurencechuawebresume](https://laurencechua.github.io/laurencechuawebresume/) |
 | GitHub | [github.com/laurencechua](https://github.com/laurencechua) |
 
-<p align="center">
-  <a href="https://www.flagpulse.xyz/?u=haiyunn"><img src="https://img.shields.io/badge/FlagPulse-haiyunn_%7C_Bronze_%7C_0_XP-06b6d4?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=white&amp;labelColor=091124" alt="FlagPulse profile: haiyunn, Bronze, 0 XP" /></a>
-</p>
+</div>
+
+<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>

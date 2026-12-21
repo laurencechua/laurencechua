@@ -1,0 +1,36 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # daily, 22:00 UTC (6:00 AM Philippine time)
+  workflow_dispatch:        # lets you run it manually from the Actions tab
+  push:
+    paths:
+      - "scripts/generate.py"
+      - "assets/**"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats.svg and heatmap.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "laurencechua"
+          git config user.email "318529186+laurencechua@users.noreply.github.com"
+          git add stats.svg heatmap.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
+          git push
