@@ -10,7 +10,6 @@
 
 <p>✦ ───────────────────────────── ✦</p>
 
-<p align="center"><sub><img src="./assets/portrait.jpg" width="400" height="400" alt="Jhon Laurence L. Chua"/></sub></p>
 
 </div>
 
