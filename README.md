@@ -6,8 +6,6 @@
   <img src="./assets/header.svg" width="100%" alt="Jhon Laurence L. Chua — terminal hero card with animated portrait" />
 </a><br>
 
-<p align="center"><img src="./assets/portrait.jpg" width="400" alt="Portrait of Jhon Laurence L. Chua" /></p>
-
 </div>
 
 ## About me
