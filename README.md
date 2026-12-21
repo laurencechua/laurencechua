@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="./header.svg" width="100%" alt="Jhon Laurence L. Chua - BSIT student, aspiring cybersecurity engineer" /></a>
+<a href="https://laurencechua.github.io/laurencechuawebresume/"><img src="./assets/header.svg" width="100%" alt="Jhon Laurence L. Chua - BSIT student, aspiring cybersecurity engineer" /></a>
 
 **Jhon Laurence L. Chua**
 
@@ -10,7 +10,7 @@
 
 <p>✦ ───────────────────────────── ✦</p>
 
-<p align="center"><sub><img src="Chua, Jhon Laurence L..jpeg" width="400" height="400" alt="Jhon Laurence L. Chua"/></sub></p>
+<p align="center"><sub><img src="./assets/portrait.jpg" width="400" height="400" alt="Jhon Laurence L. Chua"/></sub></p>
 
 </div>
 
@@ -69,9 +69,9 @@ I am also comfortable with marketing work: ad copy, campaign concepts, social me
 
 ## GitHub, at a glance
 
-<img src="./stats.svg" width="100%" alt="GitHub stats: 4 repositories, 0 stars, 110 contributions, 2 followers" />
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats: repositories, stars, contributions and followers" />
 
-<img src="./heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
+<img src="./assets/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last year" />
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
